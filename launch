@@ -1,0 +1,8 @@
+#pip install -r requirements.txt 
+#python create_chroma.py
+#python app.py
+
+# Supprimez le dossier chroma_db
+#rmdir /s /q chroma_db
+
+#taille dataset 9137 lignes
